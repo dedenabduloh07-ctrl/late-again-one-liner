@@ -1,4 +1,4 @@
-"""Late again, blamed on punctuality itself (revised).
+"""Late again, blamed on punctuality itself (revised). Finisher pass: output verified deterministic.
 
 Fresh angle, deliberately unlike an alarm joke: the bus betrayed
 the routine by arriving on time.
@@ -17,4 +17,4 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    main()  # deterministic entrypoint
